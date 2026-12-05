@@ -1,126 +1,126 @@
 {
     "made_by": "@siam3310",
-    "last_update_time": "2026-12-04 18:37:33 UTC",
+    "last_update_time": "2026-12-05 09:41:35 UTC",
     "scraped_media": [
+        {
+            "name": "Dear 90s",
+            "year": null,
+            "quality": "720p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E10.Bengali.720p.mkv"
+        },
+        {
+            "name": "MTV Roadies",
+            "year": "2026",
+            "quality": "720p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]MTV.Roadies.(2026).S21E15.Hindi.720p.mkv"
+        },
         {
             "name": "Bigg Boss",
             "year": null,
-            "quality": "1080p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S01E97.Bengali.1080p.mkv"
+            "quality": "720p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S01E97.Bengali.720p.mkv"
         },
         {
-            "name": "Prince of Mollywood",
-            "year": null,
-            "quality": "1080p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Prince.of.Mollywood.S01E49-52.Dual.1080p.mkv"
+            "name": "The Substitute",
+            "year": "2026",
+            "quality": "480P",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Substitute.(2026).S01E01-04.Dual.480P.mkv"
         },
         {
-            "name": "The Devils Hour",
+            "name": "Maatrubhumi May War Rest in Peace  Hindi HDTC",
             "year": "2026",
             "quality": "1080p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Devils.Hour.(2026).S03.Dual.1080p.mkv"
-        },
-        {
-            "name": "Dear 90s",
-            "year": null,
-            "quality": "720p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E09.Bengali.720p.mkv"
-        },
-        {
-            "name": "Dear 90s",
-            "year": null,
-            "quality": "1080p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E09.Bengali.1080p.mkv"
-        },
-        {
-            "name": "Dark",
-            "year": "2017",
-            "quality": "1080p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dark.(2017).S01E04.Dual.Hindi.HQ.1080p.mkv"
-        },
-        {
-            "name": "Prince of Mollywood",
-            "year": null,
-            "quality": "720p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Prince.of.Mollywood.S01E49-52.Dual.720p.mkv"
-        },
-        {
-            "name": "Prince of Mollywood",
-            "year": null,
-            "quality": "720p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Prince.of.Mollywood.S01E45-48.Dual.720p.mkv"
-        },
-        {
-            "name": "Dark",
-            "year": "2017",
-            "quality": "720p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dark.(2017).S01E04.Dual.Hindi.HQ.720p.mkv"
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Maatrubhumi.May.War.Rest.in.Peace.(2026).Hindi.HDTC.1080p.mkv"
         },
         {
             "name": "The Gallerist  Dual",
             "year": "2026",
             "quality": "720P",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Gallerist.(2026).Dual.720P.mkv"
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Gallerist.(2026).Dual.720P.mkv"
+        },
+        {
+            "name": "The Jane Austen Book Club  Dual",
+            "year": "2007",
+            "quality": "1080p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Jane.Austen.Book.Club.(2007).Dual.1080p.mkv"
+        },
+        {
+            "name": "Dear 90s",
+            "year": null,
+            "quality": "1080p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E10.Bengali.1080p.mkv"
+        },
+        {
+            "name": "Bigg Boss",
+            "year": null,
+            "quality": "1080p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S20E90.Hindi.1080p.mkv"
+        },
+        {
+            "name": "The Jane Austen Book Club  Dual",
+            "year": "2007",
+            "quality": "720p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Jane.Austen.Book.Club.(2007).Dual.720p.mkv"
+        },
+        {
+            "name": "Bigg Boss",
+            "year": null,
+            "quality": "720p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S20E90.Hindi.720p.mkv"
+        },
+        {
+            "name": "Maatrubhumi May War Rest in Peace  Hindi HDTC",
+            "year": "2026",
+            "quality": "480p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Maatrubhumi.May.War.Rest.in.Peace.(2026).Hindi.HDTC.480p.mkv"
+        },
+        {
+            "name": "The Substitute",
+            "year": "2026",
+            "quality": "1080P",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Substitute.(2026).S01E01-04.Dual.1080P.mkv"
+        },
+        {
+            "name": "MTV Roadies",
+            "year": "2026",
+            "quality": "1080p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]MTV.Roadies.(2026).S21E15.Hindi.1080p.mkv"
         },
         {
             "name": "The Gallerist  Dual",
             "year": "2026",
             "quality": "480P",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Gallerist.(2026).Dual.480P.mkv"
-        },
-        {
-            "name": "The Gallerist  Dual",
-            "year": "2026",
-            "quality": "1080P",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Gallerist.(2026).Dual.1080P.mkv"
-        },
-        {
-            "name": "Bigg Boss",
-            "year": null,
-            "quality": "1080p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S20E90.Hindi.1080p.mkv"
-        },
-        {
-            "name": "Bigg Boss",
-            "year": null,
-            "quality": "720p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S20E90.Hindi.720p.mkv"
-        },
-        {
-            "name": "Bigg Boss",
-            "year": null,
-            "quality": "720p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S01E97.Bengali.720p.mkv"
-        },
-        {
-            "name": "Prince of Mollywood",
-            "year": null,
-            "quality": "1080p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Prince.of.Mollywood.S01E45-48.Dual.1080p.mkv"
-        },
-        {
-            "name": "Dear 90s",
-            "year": null,
-            "quality": "720p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E10.Bengali.720p.mkv"
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Gallerist.(2026).Dual.480P.mkv"
         },
         {
             "name": "Dear 90s",
             "year": null,
             "quality": "1080p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E10.Bengali.1080p.mkv"
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E09.Bengali.1080p.mkv"
         },
         {
-            "name": "The Devils Hour",
+            "name": "Maatrubhumi May War Rest in Peace  Hindi HDTC",
             "year": "2026",
             "quality": "720p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Devils.Hour.(2026).S03.Dual.720p.mkv"
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Maatrubhumi.May.War.Rest.in.Peace.(2026).Hindi.HDTC.720p.mkv"
         },
         {
-            "name": "The Devils Hour",
+            "name": "Bigg Boss",
+            "year": null,
+            "quality": "1080p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S01E97.Bengali.1080p.mkv"
+        },
+        {
+            "name": "The Substitute",
             "year": "2026",
-            "quality": "480p",
-            "link": "https://prtgf.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Devils.Hour.(2026).S03.Dual.480p.mkv"
+            "quality": "720P",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]The.Substitute.(2026).S01E01-04.Dual.720P.mkv"
+        },
+        {
+            "name": "Dear 90s",
+            "year": null,
+            "quality": "720p",
+            "link": "https://odfgvc.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E09.Bengali.720p.mkv"
         }
     ]
 }
