@@ -1,78 +1,12 @@
 {
     "made_by": "@siam3310",
-    "last_update_time": "2026-12-17 19:27:51 UTC",
+    "last_update_time": "2026-12-17 22:56:49 UTC",
     "scraped_media": [
-        {
-            "name": "Bigg Boss",
-            "year": null,
-            "quality": "720p",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S20E103.Hindi.720p.mkv"
-        },
-        {
-            "name": "Bigg Boss",
-            "year": null,
-            "quality": "1080p",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S20E103.Hindi.1080p.mkv"
-        },
-        {
-            "name": "Dhai Chaal",
-            "year": "2026",
-            "quality": "1080P",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dhai.Chaal.(2026).S01E13-16.1080P.mkv"
-        },
         {
             "name": "Udta Teer  Hindi",
             "year": "2026",
             "quality": "720P",
             "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Udta.Teer.(2026).Hindi.720P.mkv"
-        },
-        {
-            "name": "Pushpaka Vimanam",
-            "year": null,
-            "quality": "720p",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Pushpaka.Vimanam.S01E21-24.Dual.720p.mkv"
-        },
-        {
-            "name": "Nine to Six",
-            "year": "2026",
-            "quality": "1080p",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Nine.to.Six.(2026).S01E08.Dual.1080p.mkv"
-        },
-        {
-            "name": "Udta Teer  Hindi",
-            "year": "2026",
-            "quality": "480P",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Udta.Teer.(2026).Hindi.480P.mkv"
-        },
-        {
-            "name": "Melcow Pondicherry  Dual",
-            "year": "2026",
-            "quality": "720P",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Melcow.Pondicherry.(2026).Dual.720P.mkv"
-        },
-        {
-            "name": "Operation Mole OM 2026 Dual",
-            "year": null,
-            "quality": "720P",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Operation.Mole.OM.2026.Dual.720P.mkv"
-        },
-        {
-            "name": "Dear 90s",
-            "year": null,
-            "quality": "720p",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E19.Bengali.720p.mkv"
-        },
-        {
-            "name": "Classroom Of The Elite",
-            "year": null,
-            "quality": null,
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Classroom.Of.The.Elite.S04E16.Dual.mkv"
-        },
-        {
-            "name": "Dear 90s",
-            "year": null,
-            "quality": "1080p",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E19.Bengali.1080p.mkv"
         },
         {
             "name": "Nine to Six",
@@ -81,16 +15,16 @@
             "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Nine.to.Six.(2026).S01E08.Dual.720p.mkv"
         },
         {
-            "name": "Udta Teer  Hindi",
-            "year": "2026",
-            "quality": "1080P",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Udta.Teer.(2026).Hindi.1080P.mkv"
+            "name": "Bigg Boss",
+            "year": null,
+            "quality": "1080p",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S20E103.Hindi.1080p.mkv"
         },
         {
             "name": "Operation Mole OM 2026 Dual",
             "year": null,
-            "quality": "480P",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Operation.Mole.OM.2026.Dual.480P.mkv"
+            "quality": "720P",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Operation.Mole.OM.2026.Dual.720P.mkv"
         },
         {
             "name": "Melcow Pondicherry  Dual",
@@ -99,10 +33,52 @@
             "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Melcow.Pondicherry.(2026).Dual.480P.mkv"
         },
         {
-            "name": "Pushpaka Vimanam",
+            "name": "Melcow Pondicherry  Dual",
+            "year": "2026",
+            "quality": "1080P",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Melcow.Pondicherry.(2026).Dual.1080P.mkv"
+        },
+        {
+            "name": "Udta Teer  Hindi",
+            "year": "2026",
+            "quality": "480P",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Udta.Teer.(2026).Hindi.480P.mkv"
+        },
+        {
+            "name": "Dear 90s",
             "year": null,
             "quality": "1080p",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Pushpaka.Vimanam.S01E21-24.Dual.1080p.mkv"
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E19.Bengali.1080p.mkv"
+        },
+        {
+            "name": "Operation Mole OM 2026 Dual",
+            "year": null,
+            "quality": "480P",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Operation.Mole.OM.2026.Dual.480P.mkv"
+        },
+        {
+            "name": "Nine to Six",
+            "year": "2026",
+            "quality": "1080p",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Nine.to.Six.(2026).S01E08.Dual.1080p.mkv"
+        },
+        {
+            "name": "Dear 90s",
+            "year": null,
+            "quality": "720p",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dear.90s.S01E19.Bengali.720p.mkv"
+        },
+        {
+            "name": "Melcow Pondicherry  Dual",
+            "year": "2026",
+            "quality": "720P",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Melcow.Pondicherry.(2026).Dual.720P.mkv"
+        },
+        {
+            "name": "Pushpaka Vimanam",
+            "year": null,
+            "quality": "720p",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Pushpaka.Vimanam.S01E21-24.Dual.720p.mkv"
         },
         {
             "name": "Dhai Chaal",
@@ -111,16 +87,40 @@
             "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dhai.Chaal.(2026).S01E13-16.720P.mkv"
         },
         {
+            "name": "Pushpaka Vimanam",
+            "year": null,
+            "quality": "1080p",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Pushpaka.Vimanam.S01E21-24.Dual.1080p.mkv"
+        },
+        {
+            "name": "Bigg Boss",
+            "year": null,
+            "quality": "720p",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Bigg.Boss.S20E103.Hindi.720p.mkv"
+        },
+        {
             "name": "Operation Mole OM 2026 Dual",
             "year": null,
             "quality": "1080P",
             "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Operation.Mole.OM.2026.Dual.1080P.mkv"
         },
         {
-            "name": "Melcow Pondicherry  Dual",
+            "name": "Dhai Chaal",
             "year": "2026",
             "quality": "1080P",
-            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Melcow.Pondicherry.(2026).Dual.1080P.mkv"
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Dhai.Chaal.(2026).S01E13-16.1080P.mkv"
+        },
+        {
+            "name": "Classroom Of The Elite",
+            "year": null,
+            "quality": null,
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Classroom.Of.The.Elite.S04E16.Dual.mkv"
+        },
+        {
+            "name": "Udta Teer  Hindi",
+            "year": "2026",
+            "quality": "1080P",
+            "link": "https://certgh.b-cdn.net/s3/upload/videos/2026/12/[Fibwatch.Com]Udta.Teer.(2026).Hindi.1080P.mkv"
         }
     ]
 }
